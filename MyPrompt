@@ -1,0 +1,39 @@
+البرومبت 👇
+Use the scroll-world skill (https://github.com/oso95/scroll-world) to build a personal
+portfolio website for a freelance [PROFESSION]. Its one job: get this person hired.
+
+THE PERSON
+Who: a [AGE]-year-old [NATIONALITY / CITY] [man / woman / you decide]
+Name: [NAME / invent one with a short brand]
+Clients they want: [WHO SHOULD HIRE THEM, e.g. brands, startups, YouTubers]
+Workflow to show: [THEIR STEPS / propose the real stages of a [PROFESSION]'s workflow]
+
+THE EXPERIENCE
+The scroll journey should feel like [GENRE: an action movie / a heist / a space mission /
+a documentary / you decide]. Every scene is one step of their workflow, so scrolling through
+the site is watching them work. The scroll mechanic itself must be a metaphor for the craft
+(for a video editor, the scroll bar is the playhead). Invent that metaphor and pitch it to me.
+The website experience should itself be proof of their creativity.
+
+TOOLS
+Generate the person first with Higgsfield Nano Banana 3 as a character sheet, then use it
+  as the identity reference for every scene image (also Nano Banana 3).
+Camera flights between scenes: Higgsfield [Seedance 2.5 / you decide], with each scene's
+  image as the start and end frame so the whole film is one seamless take.
+Sound: [a music score with an on/off switch / none].
+
+BEFORE YOU BUILD
+Interview me first. Ask about anything vague: the concept, camera style, look, name, mobile
+version, credit budget and the interface layer over the video. Give options with your
+recommendation. Show me the cast and the scene list before spending any credits, and render
+ONE test clip to confirm the real cost before rendering the rest.
+
+QUALITY BAR
+Scrolling must feel as smooth as playing the video: encode for fast seeking (no B-frames,
+  short keyframe interval) and give the scroll momentum.
+Check every scene-to-scene seam frame by frame, and re-render any clip that pops.
+After the film: about, selected work, skills, a big contact call-to-action.
+Test it in the browser yourself before telling me it's done.
+
+Make this the best thing you've ever built. People should see it and want one.
+
